@@ -1,0 +1,40 @@
+# ============================================================
+# Module 7 — AI Application Development and APIs
+# Python dependencies
+#
+# Install everything with:
+#   pip install -r requirements.txt
+# ============================================================
+
+# --- Backend framework ---------------------------------------
+fastapi
+uvicorn[standard]
+
+# --- LLM client (Groq, via OpenAI-compatible SDK) -------------
+openai
+
+# --- Environment variables -------------------------------------
+python-dotenv
+
+# --- Frontend UIs ------------------------------------------------
+streamlit
+gradio
+
+# --- Async HTTP + WebSockets --------------------------------------
+httpx
+websockets
+
+# --- Auth (JWT + password hashing) -----------------------------
+python-jose[cryptography]
+passlib[bcrypt]
+
+# --- Embeddings (free, local, no API key needed) -----------------
+sentence-transformers
+numpy
+pandas
+
+# --- Misc utilities ------------------------------------------------
+requests
+pydantic
+python-multipart
+sse-starlette
